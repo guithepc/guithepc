@@ -32,6 +32,23 @@ I take AI products from idea to production: pick the model with a benchmark, pro
 - [**video-ideas-kanban**](https://github.com/guithepc/video-ideas-kanban): public board where the community suggests and votes on video ideas, behind a WAF with automated deploys. Spring Boot, React, PostgreSQL. [Live](https://ideias.pctheone.com)
 - [**hub-acelera**](https://github.com/guithepc/hub-acelera): 3D showcase of the projects built by the Acelera Dev community. [Live](https://hub.aceleradev.com.br)
 
+### Videos
+
+I teach on YouTube (in Portuguese) how I build and ship with AI agents.
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://www.youtube.com/watch?v=3L5WKDe_mdo"><img src="https://img.youtube.com/vi/3L5WKDe_mdo/hqdefault.jpg" alt="How I automate everything with Hermes Agent" width="100%"></a><br>
+      <sub><b>How I automate everything with Hermes Agent</b></sub>
+    </td>
+    <td width="50%">
+      <a href="https://www.youtube.com/watch?v=BNKIEr8WLhg"><img src="https://img.youtube.com/vi/BNKIEr8WLhg/hqdefault.jpg" alt="How I ship my side projects, from zero to deploy" width="100%"></a><br>
+      <sub><b>How I ship my side projects, from zero to deploy</b></sub>
+    </td>
+  </tr>
+</table>
+
 ### Tech stack
 
 **AI**
@@ -70,3 +87,4 @@ I take AI products from idea to production: pick the model with a benchmark, pro
 ### Currently
 
 - Founding Engineer at Yomatico, building [ScanFatura](https://scanfatura.com): snap a photo of any invoice, Portuguese or foreign, and the data lands in the right spreadsheet, ready for the accountant. I own the AI pipeline, the Google Cloud infrastructure, security and product.
+- Teaching what I build on [YouTube](https://www.youtube.com/@pctheone).
